@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Full Stack Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Hello, I am<br><span>Emil Anthony D. Jimena</span></h1>
+            <p class="hero-subtitle">Aspiring data-driven developer focused on programming, analytics, and building practical software solutions.</p>
+            <a href="#projects" class="hero-cta">
+                View my work <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+        <canvas id="networkCanvas" class="network-background"></canvas>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <h2 class="section-title">About me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <svg viewBox="0 0 200 280" xmlns="http://www.w3.org/2000/svg" class="profile-svg">
+                        <ellipse cx="100" cy="70" rx="35" ry="40" fill="none" stroke="url(#gradientStroke)" stroke-width="2"/>
+                        <path d="M 60 120 Q 60 100 100 100 Q 140 100 140 120 L 140 200 Q 100 220 60 200 Z" fill="none" stroke="url(#gradientStroke)" stroke-width="2"/>
+                        <defs>
+                            <linearGradient id="gradientStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#6b7eff;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#ff4444;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="about-text">
+                    <p>
+                        I have a strong passion for coding and a genuine curiosity about how software and systems operate behind the scenes. Understanding the logic that powers applications is what keeps me engaged and excited about development.
+                    </p>
+                    <p>
+                        For me, programming is more than just building features. It is a constant challenge that creates new opportunities to learn, adapt, and grow with every project and problem I encounter.
+                    </p>
+                    <p>
+                        My motivation comes from continuously improving my skills, exploring new technologies, and strengthening the reasoning behind every solution I create. That curiosity, persistence, and love for problem-solving help me become a better developer each day.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-container">
+            <h2 class="section-title">Skills</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-brands fa-php"></i></span>
+                        <h3>PHP Development</h3>
+                        <p class="skill-summary">Backend Systems</p>
+                    </div>
+                    <p class="skill-description">Experience in building backend systems using PHP for handling application logic, user requests, and database interactions.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-brands fa-symfony"></i></span>
+                        <h3>Symfony Framework</h3>
+                        <p class="skill-summary">MVC Web Apps</p>
+                    </div>
+                    <p class="skill-description">Proficient in developing structured web applications using Symfony and the MVC architecture for scalability, organization, and maintainability.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-solid fa-feather-pointed"></i></span>
+                        <h3>Twig Template Engine</h3>
+                        <p class="skill-summary">Clean Templates</p>
+                    </div>
+                    <p class="skill-description">Skilled in creating clean and efficient frontend templates using Twig, separating presentation from backend logic.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo skill-logo-text">D</span>
+                        <h3>Doctrine ORM</h3>
+                        <p class="skill-summary">Object Mapping</p>
+                    </div>
+                    <p class="skill-description">Experience in using Doctrine for object-relational mapping to manage database operations through PHP objects instead of raw SQL.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-solid fa-database"></i></span>
+                        <h3>MySQL Database Management</h3>
+                        <p class="skill-summary">Relational Data</p>
+                    </div>
+                    <p class="skill-description">Knowledgeable in designing and managing relational databases for storing and organizing system data such as users, subjects, and programs.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-solid fa-box-open"></i></span>
+                        <h3>Composer</h3>
+                        <p class="skill-summary">Dependencies</p>
+                    </div>
+                    <p class="skill-description">Familiar with Composer for managing PHP project dependencies, ensuring proper installation and version control of required libraries.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-brands fa-java"></i></span>
+                        <h3>Java Programming</h3>
+                        <p class="skill-summary">OOP Applications</p>
+                    </div>
+                    <p class="skill-description">Experience in developing object-oriented applications using Java for software engineering tasks and system implementation.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-solid fa-diagram-project"></i></span>
+                        <h3>Software Engineering</h3>
+                        <p class="skill-summary">OOP Principles</p>
+                    </div>
+                    <p class="skill-description">Applied core software engineering principles such as modular design, encapsulation, and separation of concerns in building maintainable systems.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-solid fa-code-branch"></i></span>
+                        <h3>Data Structures &amp; Algorithms</h3>
+                        <p class="skill-summary">Efficient Logic</p>
+                    </div>
+                    <p class="skill-description">Implemented and utilized fundamental data structures and algorithms to solve programming problems efficiently.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-solid fa-folder-open"></i></span>
+                        <h3>File Handling &amp; Data Processing</h3>
+                        <p class="skill-summary">Input &amp; Output</p>
+                    </div>
+                    <p class="skill-description">Skilled in reading, writing, and processing data from files for application logic and system input/output handling.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-brands fa-css3-alt"></i></span>
+                        <h3>CSS3</h3>
+                        <p class="skill-summary">Responsive Styling</p>
+                    </div>
+                    <p class="skill-description">Skilled in styling responsive and visually structured interfaces using CSS3 for layout, spacing, animation, and consistent presentation.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-brands fa-js"></i></span>
+                        <h3>JavaScript</h3>
+                        <p class="skill-summary">Client-Side Logic</p>
+                    </div>
+                    <p class="skill-description">Experience using JavaScript to add interactivity, dynamic behavior, and client-side logic to web pages and web applications.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-brands fa-java"></i></span>
+                        <h3>Java OOP</h3>
+                        <p class="skill-summary">Object-Oriented Design</p>
+                    </div>
+                    <p class="skill-description">Strong understanding of object-oriented programming in Java, applying classes, inheritance, encapsulation, and polymorphism in software development.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-brands fa-laravel"></i></span>
+                        <h3>Laravel</h3>
+                        <p class="skill-summary">PHP Framework</p>
+                    </div>
+                    <p class="skill-description">Familiar with Laravel for building structured PHP applications using routing, controllers, migrations, and MVC-based development patterns.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-brands fa-git-alt"></i></span>
+                        <h3>Git &amp; Version Control</h3>
+                        <p class="skill-summary">Source Tracking</p>
+                    </div>
+                    <p class="skill-description">Experience using Git for source code management, version tracking, and collaborative development.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card-content">
+                        <span class="skill-logo"><i class="fa-solid fa-lightbulb"></i></span>
+                        <h3>Problem Solving &amp; System Design</h3>
+                        <p class="skill-summary">Functional Solutions</p>
+                    </div>
+                    <p class="skill-description">Applied logical thinking and system design concepts to develop functional software solutions for academic requirements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-container">
+            <h2 class="section-title">Projects</h2>
+            
+            <div class="projects-list">
+                <div class="project-item">
+                    <div class="project-preview">
+                        <div class="preview-placeholder" style="background: linear-gradient(135deg, #4f6dff 0%, #ff5d7a 100%);">
+                            <i class="fa-brands fa-php"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Computer Science Elective 1 Final Project</h3>
+                        <p>Built a backend-focused web application using PHP with Symfony MVC architecture, Twig templates, Doctrine ORM, MySQL database management, and Composer dependency management to create a structured and maintainable system.</p>
+                        <div class="project-tech">
+                            <span>PHP</span>
+                            <span>Symfony</span>
+                            <span>Twig</span>
+                            <span>Doctrine ORM</span>
+                            <span>MySQL</span>
+                            <span>Composer</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/emilJimena/finalcsproj" class="project-link" target="_blank" rel="noopener noreferrer">VIEW REPOSITORY</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item reverse">
+                    <div class="project-preview">
+                        <div class="preview-placeholder" style="background: linear-gradient(135deg, #f59f00 0%, #ff3d6e 100%);">
+                            <i class="fa-brands fa-java"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Software Engineering 2 Project</h3>
+                        <p>Developed a Java-based project applying object-oriented programming, software engineering principles, data structures and algorithms, file handling, Git-based version control, and problem-solving driven system design.</p>
+                        <div class="project-tech">
+                            <span>Java</span>
+                            <span>OOP</span>
+                            <span>Software Engineering</span>
+                            <span>Data Structures</span>
+                            <span>File Handling</span>
+                            <span>Git</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/emilJimena/SoftEng-2" class="project-link" target="_blank" rel="noopener noreferrer">VIEW REPOSITORY</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-details">
+                <a href="mailto:eadjimena@addu.edu.ph" class="contact-subtitle contact-email">
+                    <i class="fas fa-envelope"></i>
+                    <span>eadjimena@addu.edu.ph</span>
+                </a>
+                <a href="tel:09776459359" class="contact-subtitle contact-email">
+                    <i class="fas fa-phone"></i>
+                    <span>09776459359</span>
+                </a>
+            </div>
+
+            <div class="social-footer">
+                <a href="https://github.com/emilJimena" class="social-icon" title="GitHub" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.facebook.com/emil.jimena.5" class="social-icon" title="Facebook" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/emilio_anthonio/" class="social-icon" title="Instagram" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <a href="#hero" class="footer-logo">
+                <i class="fas fa-arrow-up"></i>
+            </a>
+            <p>&copy; 2026. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
